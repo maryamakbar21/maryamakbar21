@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Maryam 👋
 
-<!--
-**maryamakbar21/maryamakbar21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I'm building practical, real-world data projects to apply my analytical and technical skills and turn data into meaningful business insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills & Tools
+
+- SQL | Microsoft SQL Server
+- Microsoft Excel
+- Power BI
+- Python
+- Data Cleaning & Analysis
+- Data Visualization
+
+### 📊 Featured Project
+
+**SmartLaundrySystem — SQL Database Project**
+
+A complete SQL Server database project designed for a real-world laundry business, including:
+
+- Database design and relationships
+- Customers, Orders, Services & Payments
+- Advanced SQL queries
+- Views
+- Stored Procedures
+- Functions
+- Indexes
+
+### 📈 Currently Working On
+
+- Building practical data analysis projects
+- Applying SQL, Excel, Power BI and Python to real-world datasets
+- Developing a portfolio for Data Analyst opportunities
+
+### 💼 Career Goal
+
+Seeking opportunities as a **Junior Data Analyst / Data Analyst**, where I can apply my analytical and technical skills to solve real-world business problems.
+
+---
+
+📫 **Let's connect and grow together!**
